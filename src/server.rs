@@ -28,8 +28,6 @@ pub fn host_server(docs: &PathBuf) {
             path.push("index.html");
         }
 
-        println!("{:?}", path);
-
         if let Ok(file) = File::open(&path) {
             _ = request.respond(Response::from_file(file));
         } else {

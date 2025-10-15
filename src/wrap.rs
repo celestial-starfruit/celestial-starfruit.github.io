@@ -1,6 +1,6 @@
 use maud::{DOCTYPE, PreEscaped, html};
 
-const TABS: [&'static str; 6] = ["Home", "Coding", "Music", "Art", "Celeste", "Blog"];
+const TABS: [&'static str; 6] = ["index", "programs", "Music", "Art", "Celeste", "Blog"];
 
 pub fn wrap_code(content: String) -> String {
     html! {
@@ -10,9 +10,9 @@ pub fn wrap_code(content: String) -> String {
                 link rel="stylesheet" href="style.css";
             }
             body {
-                ul {
+                ul class = "titlebar" {
                     @for tab in &TABS {
-                        li { a href = (tab) { (tab) } }
+                        li class = "titleOption" { a href = {(tab) ".html"} { (tab) } }
                     }
                 }
                 (PreEscaped(content))
