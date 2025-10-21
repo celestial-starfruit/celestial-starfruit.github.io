@@ -11,7 +11,10 @@ pub fn get_programs(data: &PathBuf) -> Vec<Program> {
 pub fn generate_programs(data: &PathBuf, content: &PathBuf) -> () {
     let content_new = content.clone().join("programs.html");
     let a = html! {
-        div class = "program-grid" {
+        p {
+            "This is a list of programs that I am proud of!"
+        }
+        div class = "grid" {
             @for program in (get_programs(&data)) {
                 (program)
             }

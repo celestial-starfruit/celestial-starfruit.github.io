@@ -1,6 +1,6 @@
 use maud::{DOCTYPE, PreEscaped, html};
 
-const TABS: [&'static str; 6] = ["index", "programs", "Music", "Art", "Celeste", "Blog"];
+const TABS: [&'static str; 6] = ["index", "programs", "music", "art", "celeste", "blog"];
 
 pub fn wrap_code(content: String) -> String {
     html! {
