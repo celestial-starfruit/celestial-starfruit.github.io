@@ -1,5 +1,6 @@
 body {
   background: #fff2f4;
+  text-align: center;
 }
 
 .titlebar {
@@ -11,6 +12,7 @@ body {
 
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
 .titleOption {
@@ -43,8 +45,9 @@ body {
 
 .grid {
   display: grid;
-  grid-template-columns: auto auto auto;
+  grid-template-columns: 30% 30% 30%;
   padding: 10px;
+  justify-content: center;
 }
 
 .language {

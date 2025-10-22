@@ -13,8 +13,8 @@ use tiny_http::{Response, Server};
 // avahi-resolve --name cassandra.local
 
 pub fn host_server(docs: &PathBuf) {
-    let address = "127.0.0.1:8080";
-    // let address = "10.253.102.247:80";
+    // let address = "127.0.0.1:8080";
+    let address = "0.0.0.0:80";
     println!("http://{}", address);
 
     let server = Server::http(address).unwrap();

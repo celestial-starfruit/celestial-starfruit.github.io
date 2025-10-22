@@ -7,8 +7,8 @@ pub fn build_docs(content: &PathBuf, docs: &PathBuf) {
             if let Ok(file) = file
                 && let Ok(file_type) = file.file_type()
             {
-                let content_new = content.clone().join(file.file_name());
-                let mut docs_new = docs.clone().join(file.file_name());
+                let content_new = content.join(file.file_name());
+                let mut docs_new = docs.join(file.file_name());
 
                 if file_type.is_dir() {
                     fs::create_dir(&docs_new).expect("Could not create folder");

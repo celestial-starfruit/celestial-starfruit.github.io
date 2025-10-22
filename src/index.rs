@@ -15,8 +15,7 @@ pub fn generate_index(data: &PathBuf, docs: &PathBuf) -> () {
             but tend to return to celeste after enough time passes.
             "#
         }
-        img src="/frozen-pasta.jpg";
-        div class = "program-grid" {
+        div class = "grid" {
             @for program in (get_programs(&data).iter().take(3)) {
                 (program)
             }

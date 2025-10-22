@@ -14,7 +14,7 @@ pub fn generate_celeste(data: &PathBuf, content: &PathBuf) -> () {
     let content_new = content.clone().join("celeste.html");
     let a = html! {
         p {
-            "This is a list of hardlist celeste maps that I have cleared/started/am interested in clearing"
+            "a list of hardlist celeste maps I have cleared/started/am interested in"
         }
         table style="width:70%;
         margin-left: auto;
