@@ -7,12 +7,12 @@ pub fn wrap_code(content: String) -> String {
         (DOCTYPE)
         html {
             head {
-                link rel="stylesheet" href="style.css";
+                link rel="stylesheet" href="/style.css";
             }
             body {
                 ul class = "titlebar" {
                     @for tab in &TABS {
-                        li class = "titleOption" { a href = {(tab) ".html"} { (tab) } }
+                        li class = "titleOption" { a href = {"/" (tab) ".html"} { (tab) } }
                     }
                 }
                 (PreEscaped(content))

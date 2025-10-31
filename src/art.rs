@@ -2,11 +2,6 @@ use crate::wrap::wrap_code;
 use maud::html;
 use std::{fs, path::PathBuf};
 
-// pub fn get_programs(data: &PathBuf) -> Vec<Program> {
-//     let data = fs::read_to_string(data.join("programs.json")).unwrap();
-//     serde_json::from_str(&data).unwrap()
-// }
-
 pub fn generate_art(data: &PathBuf, content: &PathBuf) -> () {
     let content_new = content.clone().join("art.html");
     let art_source_path = data.join("art");

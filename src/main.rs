@@ -1,6 +1,7 @@
 use std::{env, fs, path::PathBuf};
 
 mod art;
+mod blog;
 mod build;
 mod celeste;
 mod index;
@@ -27,6 +28,7 @@ pub fn main() {
     programs::generate_programs(&data, &docs);
     celeste::generate_celeste(&data, &docs);
     art::generate_art(&source, &docs);
+    blog::generate_blog(&source, &docs);
 
     host_server(&docs);
 }
