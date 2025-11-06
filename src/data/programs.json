@@ -1,0 +1,19 @@
+[
+    {
+      "name": "google",
+      "link": "www.google.com",
+      "description": "i worked on google",
+      "languages": [
+        "idk",
+        "didn't actually do this"
+      ]
+    },
+    {
+      "name": "NEA",
+      "link": "cba",
+      "description": "A school project I spent too much time on",
+      "languages": [
+        "python", "javascript"
+      ]
+    }
+]

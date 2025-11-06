@@ -1,0 +1,73 @@
+[
+	{
+		"name": "Passionfruit Pantheon",
+		"link": "https://gamebanana.com/mods/424541",
+		"difficulty": 2,
+		"rooms_completed": 18,
+		"rooms_total": 18
+	},
+	{
+		"name": "Pumber",
+		"link": "https://gamebanana.com/mods/424541",
+		"difficulty": 1,
+		"rooms_completed": 9,
+		"rooms_total": 9,
+		"rooms_fc_completed": 12,
+		"rooms_fc_total": 14
+	},
+	{
+		"name": "GDDI",
+		"link": "https://gamebanana.com/mods/527067",
+		"difficulty": 1,
+		"rooms_completed": 6,
+		"rooms_total": 7
+	},
+	{
+		"name": "Avian ascension",
+		"link": "https://gamebanana.com/mods/379726",
+		"difficulty": 3,
+		"rooms_completed": 7,
+		"rooms_total": 7
+	},
+	{
+		"name": "Solar Express",
+		"link": "https://gamebanana.com/mods/424541",
+		"difficulty": 1,
+		"rooms_completed": 8,
+		"rooms_total": 8,
+		"rooms_fc_completed": 11,
+		"rooms_fc_total": 11
+	},
+	{
+		"name": "Sumber",
+		"link": "https://gamebanana.com/mods/496206",
+		"difficulty": 6,
+		"rooms_completed": 9,
+		"rooms_total": 10,
+		"rooms_fc_completed": 9,
+		"rooms_fc_total": 11
+	},
+	{
+		"name": "Crystalarium",
+		"link": "https://gamebanana.com/mods/573409",
+		"difficulty": 4,
+		"rooms_completed": 0,
+		"rooms_total": 20
+	},
+	{
+		"name": "Road to Purgation",
+		"link": "https://gamebanana.com/mods/503046",
+		"difficulty": 4,
+		"rooms_completed": 0,
+		"rooms_total": 10,
+		"rooms_fc_completed": 0,
+		"rooms_fc_total": 12
+	},
+	{
+		"name": "MOCE CPVL",
+		"link": "https://gamebanana.com/mods/503046",
+		"difficulty": 2,
+		"rooms_completed": 8,
+		"rooms_total": 11
+	}
+]

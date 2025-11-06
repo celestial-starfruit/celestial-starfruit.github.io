@@ -1,0 +1,63 @@
+body {
+  background: #fff2f4;
+  text-align: center;
+}
+
+.titlebar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #ffccd4;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.titleOption {
+    float: left;
+}
+
+.titleOption a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.titleOption a:hover:not(.active) {
+    background-color: #ffb2bf;
+}
+
+.active {
+    background-color: #ff99aa;
+}
+
+.program {
+  border: 1px solid black;
+  border-radius: 5px;
+  text-align: center;
+  margin: 5px;
+  padding: 5px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 30% 30% 30%;
+  padding: 10px;
+  justify-content: center;
+}
+
+.language {
+  border: 1px solid red;
+  border-radius: 2px;
+  padding: 5px;
+  margin: 5px;
+}
+
+.map {
+  border-radius: 2px;
+  background-color: white;
+}
