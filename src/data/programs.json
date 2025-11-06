@@ -1,19 +1,10 @@
 [
     {
-      "name": "google",
-      "link": "www.google.com",
-      "description": "i worked on google",
+      "name": "website",
+      "link": "https://github.com/celestial-starfruit/celestial-starfruit.github.io",
+      "description": "This very website!",
       "languages": [
-        "idk",
-        "didn't actually do this"
-      ]
-    },
-    {
-      "name": "NEA",
-      "link": "cba",
-      "description": "A school project I spent too much time on",
-      "languages": [
-        "python", "javascript"
+        "rust", "html/css"
       ]
     }
 ]
